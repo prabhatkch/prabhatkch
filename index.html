@@ -1,54 +1,294 @@
-<html>
-      <head>
-            <title>Prabhat Kumar Chaudhary | Official Website</title>
-            <!--ICONSCOUT CDN-->
-            <link rel="stylesheet" href="https://unicons.iconscout.com/release/v2.1.6/css/unicons.css">
-            <link rel="stylesheet" href="style.css">
-            <link rel="icon" href="mylogo.png">
-            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-      </head> 
-      <body>
-            <div class="hero">
-                  <nav>
-                        <img src="mylogo.png" class="logo">
-                        <ul>
-                              <li><a href="index.html">HOME</a></li>
-                              <li><a href="music.html">MUSIC</a></li>
-                              <li><a href="blog.html">BLOG</a></li>
-                              <li><a href="about.html">ABOUT</a></li>
-                              <li><a href="project.html">PROJECTS</a></li>
-                        </ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prabhat Kumar Chaudhary</title>
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#111;--mute:#666;--line:#e4e4e4;--card:#f6f6f4;--accent:#0b57d0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#0d0d0d;--fg:#eee;--mute:#999;--line:#2a2a2a;--card:#181818;--accent:#7aa7ff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:clamp(16px,.9vw + 13px,19px)/1.65 Georgia,"Times New Roman",serif;overflow-wrap:break-word;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+img,video,svg{max-width:100%;height:auto}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.wrap{max-width:1600px;margin:0 auto;display:flex;flex-direction:column;min-height:calc(100vh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));min-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));padding:0 max(clamp(16px,4vw,64px),env(safe-area-inset-right)) 0 max(clamp(16px,4vw,64px),env(safe-area-inset-left))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;font:15px system-ui,sans-serif;border-bottom:1px solid var(--line)}
+nav b{white-space:nowrap}
+.links{display:flex;flex-wrap:nowrap;gap:clamp(12px,2vw,22px)}
+.links a{padding:6px 0;white-space:nowrap}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:42px;height:38px;font-size:20px;line-height:1;color:var(--fg);cursor:pointer}
+@media(max-width:1000px){.burger{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,.06);padding:4px 0}.links.open{display:flex}.links a{padding:14px 4px;border-bottom:1px solid var(--line)}.links a:last-child{border-bottom:0}}
+nav b{margin-right:auto;font-weight:600;color:var(--fg)}
+nav a{color:var(--mute)}nav a:hover{color:var(--fg);text-decoration:none}
+nav a.on{color:var(--fg);border-bottom:2px solid var(--accent)}
+.page{display:none;padding-bottom:56px}.page.on{display:block}
+.hero{display:flex;gap:32px;align-items:center;padding:56px 0 30px;flex-wrap:wrap}
+.ph{background:var(--card);border:1.5px dashed var(--line);color:var(--mute);display:flex;align-items:center;justify-content:center;text-align:center;font:13px system-ui,sans-serif;border-radius:10px;padding:10px}
+.ph.me{width:180px;height:220px;flex:none}
+.ph.wide{width:100%;height:200px;margin:14px 0}
+.ph.sq{width:100%;aspect-ratio:4/3}
+h1{font-size:clamp(28px,6.5vw,46px);line-height:1.15;margin:0 0 10px;font-weight:600;letter-spacing:-.5px}
+h2.t{font-size:clamp(26px,5vw,34px);margin:clamp(28px,6vw,48px) 0 6px;font-weight:600;letter-spacing:-.3px}
+.lead{color:var(--mute);margin:0 0 30px}
+.tag{color:var(--mute);margin:0 0 14px}
+h2.s{font:600 13px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:44px 0 18px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:18px;margin:0 0 2px;font-weight:600}
+.item{margin-bottom:24px}.item p{margin:4px 0}
+.meta{font:14px system-ui,sans-serif;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.card{display:block;border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--fg)}
+.card:hover{background:var(--card);text-decoration:none}
+.card span{display:block;font:14px system-ui,sans-serif;color:var(--mute);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:0}
+.chips li{font:14px system-ui,sans-serif;border:1px solid var(--line);border-radius:999px;padding:4px 13px}
+.award{border-left:3px solid var(--accent);padding:4px 0 4px 16px;margin:0 0 24px}
+.tl{position:relative;padding-left:30px;margin-top:34px}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--fg);transform-origin:bottom}
+.ti{position:relative;padding:0 0 38px}
+.ti:last-child{padding-bottom:0}
+.ti::before{content:"";position:absolute;left:-30px;top:.85em;width:18px;height:1px;background:var(--fg);transform-origin:left}
+.ti .d{font:13px system-ui,sans-serif;color:var(--mute);letter-spacing:.05em}
+.ti h3{margin:2px 0 4px}
+.ti p{margin:0;color:var(--mute)}
+.ti{outline:none;transition:opacity .25s ease}
+.ti::before{transition:width .3s ease,background .3s ease}
+.ti .d,.ti h3,.ti p{transition:color .25s ease,transform .3s ease}
+.tl:hover .ti,.tl:focus-within .ti{opacity:.45}
+.tl .ti:hover,.tl .ti:focus{opacity:1}
+.ti:hover::before,.ti:focus::before{width:28px;background:var(--accent)}
+.ti:hover .d,.ti:focus .d{color:var(--accent)}
+.ti:hover .d,.ti:hover h3,.ti:hover p,.ti:focus .d,.ti:focus h3,.ti:focus p{transform:translateX(10px)}
+.ti:hover p,.ti:focus p{color:var(--fg)}
+@media(prefers-reduced-motion:reduce){.ti,.ti::before,.ti .d,.ti h3,.ti p{transition:none}}
+.post{padding:26px 0;border-bottom:1px solid var(--line);max-width:68ch}
+.post:first-child{padding-top:6px}
+.post .d{font:13px system-ui,sans-serif;color:var(--mute);letter-spacing:.05em}
+.post h3{font-size:clamp(20px,3vw,24px);margin:4px 0 10px}
+.post p{margin:0 0 12px}
+.soc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.soc a{font:14px system-ui,sans-serif;border:1px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--fg);transition:border-color .2s ease,color .2s ease}
+.soc a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.ph.me{object-fit:cover;object-position:center}
+.cvb{display:inline-block;font:600 15px system-ui,sans-serif;border:1px solid var(--fg);border-radius:999px;padding:8px 20px;color:var(--fg);transition:background .2s ease,color .2s ease}
+.cvb:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+/* Pictures always fill their box exactly (cropped from the centre, never stretched) */
+.ph{position:relative;overflow:hidden}
+img.ph{display:block;padding:0;border:0;object-fit:cover;object-position:center;background:var(--card)}
+.ph>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block;object-fit:cover;object-position:center}
+.ph:has(>img){border:0;padding:0}
+img.ph.me,.ph.me>img{object-position:center 25%}
+.pub{padding:20px 0;border-bottom:1px solid var(--line);max-width:80ch}
+.pub .d{font:13px system-ui,sans-serif;color:var(--mute);letter-spacing:.05em;text-transform:uppercase}
+.pub .pt,.pub .pt2{display:block;font-size:clamp(17px,2.2vw,20px);line-height:1.4;font-weight:600;margin:6px 0 4px;color:var(--fg)}
+.pub .pt{transition:color .2s ease}
+.pub .pt:hover{color:var(--accent);text-decoration:none}
+.pub .au{color:var(--mute);font-size:.95em}
+.pub .meta{margin-top:4px}
+.tagb{display:inline-block;font:11px system-ui,sans-serif;letter-spacing:.06em;border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:1px 9px;margin-left:6px;text-transform:uppercase;vertical-align:1px}
+.pub .d .tagb:first-child{margin-left:0}
+footer{margin-top:auto;padding:24px 0 28px;border-top:1px solid var(--line);font:14px system-ui,sans-serif;color:var(--mute)}
+@media(min-width:1100px){.ph.me{width:200px;height:250px}}
+@media(max-width:700px){.hero{padding:36px 0 22px;gap:22px}.ph.me{width:100%;height:min(70vw,300px)}.ph.wide{height:min(46vw,200px)}}
+@media(max-width:480px){.card{padding:14px}.chips li{font-size:13px;padding:4px 11px}.grid{gap:12px}}
+@media(max-width:340px){body{font-size:15px}nav{font-size:14px}}
+@media(hover:none){nav a{padding:9px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
 
-                        <button id="open-menu-btn"><i class="uil uil-bars"></i></button>
-                        <button id="close-menu-btn"><i class="uil uil-multiply"></i></button>
+<nav id="nav">
+  <b>Prabhat Kumar Chaudhary</b>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <div class="links" id="links">
+  <a href="#home" data-p="home">Home</a><a href="#about" data-p="about">About</a><a href="#research" data-p="research">Research</a><a href="#projects" data-p="projects">Projects</a><a href="#media" data-p="media">Media</a><a href="#thoughts" data-p="thoughts">Thoughts</a><a href="#leadership" data-p="leadership">Leadership</a><a href="#contact" data-p="contact">Contact</a>
+  </div>
+</nav>
 
-                        <img src="moon.png" id="icon">
-                  </nav>
-            
-            <div class="info">
-                  <h1>I'm <span>Prabhat</span> Kr. Ch</h1>
-                  <p>This is my official website. Click below to discover more. <br> Someting more something better.</p>
-                  <a href="https://youtu.be/WdNJfSNzO0I" target="_blank">Watch Video</a>
-            </div>
+<!-- HOME -->
+<main class="page" id="p-home">
+  <section class="hero">
+    <img class="ph me" src="profile.png" alt="Prabhat Kumar Chaudhary">
+    <div style="flex:1;min-width:240px">
+      <h1>Prabhat Kumar Chaudhary</h1>
+      <div class="soc">
+        <a href="https://www.youtube.com/@prabhatkch" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/in/prabhatkch" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/prabhatkch" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://scholar.google.com/citations?user=R7i3Fm4AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        <a href="https://x.com/prabhatkch" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://www.instagram.com/prabhatkch_" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/prabhatkch" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.tiktok.com/@prabhatkch" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+      <p class="tag">Embedded systems &amp; edge-AI engineer, researcher and founder, based in Nepal.</p>
+      <p class="meta">R&amp;D Engineer at Kaicho Group · Founder, Savset · President, CRAST · Vice Chair, IEEE Nepal</p>
+      <p style="margin:18px 0 0"><a class="cvb" href="cv.pdf" target="_blank" rel="noopener noreferrer">View my CV ↗</a></p>
+    </div>
+  </section>
+  <p>I build intelligent hardware that works offline, in the field, for problems that matter in Nepal: crop disease, industrial monitoring, energy. Five papers, four of them on IEEE Xplore, a Best Paper Award at IEEE ICTP 2026, and a few companies along the way.</p>
+  <h2 class="s">Explore</h2>
+  <div class="grid">
+    <a class="card" href="#about"><b>About</b><span>Who I am, skills, education</span></a>
+    <a class="card" href="#research"><b>Research</b><span>Papers and ongoing studies</span></a>
+    <a class="card" href="#projects"><b>Projects</b><span>FieldScan, SCADA, Readime, Savset</span></a>
+    <a class="card" href="#media"><b>Media</b><span>YouTube and TheHamro</span></a>
+    <a class="card" href="#leadership"><b>Leadership</b><span>IEEE Nepal, CRAST, Kaicho</span></a>
+    <a class="card" href="#thoughts"><b>Thoughts</b><span>Notes and writing</span></a>
+    
+    <a class="card" href="#contact"><b>Contact</b><span>Say hello</span></a>
+  </div>
+</main>
 
-            <div class="img-box">
-                  <img src="pattern.png" class="back-img">
-                  <img src="merobot.png" class="main-img">
-            </div>
+<!-- ABOUT -->
+<main class="page" id="p-about">
+  <h2 class="t">About</h2><p class="lead">Engineer, researcher, founder.</p>
+  <div class="ph wide" style="height:260px">Photo: portrait or candid</div>
+  <p>I’m a final-year Electronics and Communication Engineering student at Nepal Engineering College (Pokhara University), and an R&amp;D engineer at Kaicho Group working on embedded systems, SCADA and IoT.</p>
+  <p>My research is about getting deep learning out of the data centre and into the field: CNNs on a Raspberry Pi or ESP32, running offline, solving local problems from crop disease to industrial energy monitoring.</p>
+  <p>Outside the lab I run a few companies and a YouTube channel, sing a little, and read widely across philosophy and technical fields.</p>
+  <h2 class="s">Skills</h2>
+  <ul class="chips">
+    <li>ESP32</li><li>Raspberry Pi</li><li>Arduino</li><li>SCADA</li><li>IoT</li><li>ThingsBoard</li><li>CNNs</li><li>Edge AI</li><li>YOLO / RT-DETR</li><li>Python</li><li>LaTeX</li><li>Web design</li><li>Video editing</li>
+  </ul>
+  <h2 class="s">Education</h2>
+  <div class="item"><h3>B.E. Electronics and Communication Engineering</h3><p class="meta">Nepal Engineering College, Pokhara University · expected June 2027</p></div>
+</main>
 
-            <div class="social-links">
-                  <a href="https://linkedin.com/in/prabhatkrch" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                  <a href="https://youtubr.com/c/prabhatchaudharyofficial" target="_blank"><i class="fab fa-youtube"></i></a>
-                  <a href="https://twitter.com/prabhatkrch" target="_blank"><i class="fab fa-twitter"></i></a>
-                  <a href="https://facebook.com/prabhatkrchh" target="_blank"><i class="fab fa-facebook"></i></a>
-                  <a href="https://github.com/prabhatkrch" target="_blank"><i class="fab fa-github"></i></a>
-                  <a href="https://spotify.com/" target="_blank"><i class="fab fa-spotify"></i></a>
-                  <a href="https://soundcloud.com/prabhatkrch" target="_blank"><i class="fab fa-soundcloud"></i></a>
-                  <a href="https://instagram.com/prabhatkrch" target="_blank"><i class="fab fa-instagram"></i></a>
-            </div>
+<!-- RESEARCH -->
+<main class="page" id="p-research">
+  <h2 class="t">Research</h2><p class="lead">Edge AI, embedded systems and energy, with a Nepal focus.</p>
+  <h2 class="s">Published</h2>
+  <div class="pub">
+    <div class="d">SEP 2026 · IEEE ICACT, Kathmandu</div>
+    <a class="pt" href="https://ieeexplore.ieee.org/document/11748684" target="_blank" rel="noopener noreferrer">IoT-Based SCADA System for Real-Time Industrial Condition Monitoring and Fault Diagnostics ↗</a>
+    <div class="au">Prabhat Kumar Chaudhary, Abinash Kumar Chaudhary, Ramhari Paudyal</div>
+    <div class="meta">IEEE Xplore</div>
+  </div>
+  <div class="pub">
+    <div class="d">AUG 2026 · IEEE ICTP, Kathmandu <span class="tagb">Best Paper Award</span></div>
+    <a class="pt" href="https://ieeexplore.ieee.org/document/11485179" target="_blank" rel="noopener noreferrer">An Efficient Deep Learning Based Mobile Application for Pigeon Pea Disease Classification ↗</a>
+    <div class="au">Prabhat Kumar Chaudhary, Santosh Kumar Chaudhary, Ujjwal Kumar Karn, Deepika Neupane, Rajiv Kumar Yadav, Deepesh Prakash Guragain, Bijaya Shrestha</div>
+    <div class="meta">IEEE Xplore</div>
+  </div>
+  <div class="pub">
+    <div class="d">AUG 2026 · IEEE ICTP, Kathmandu</div>
+    <a class="pt" href="https://ieeexplore.ieee.org/document/11485404" target="_blank" rel="noopener noreferrer">An AI-Driven CNN–LSTM Framework for Multi-Stage Driver Drowsiness Detection with Real-Time Mobile Alerts ↗</a>
+    <div class="au">Rajiv Kumar Yadav, Prabhat Kumar Chaudhary, Gargi Jha et al.</div>
+    <div class="meta">IEEE Xplore</div>
+  </div>
+  <div class="pub">
+    <div class="d">AUG 2026 · IEEE ICTP, Kathmandu</div>
+    <a class="pt" href="https://ieeexplore.ieee.org/document/11485076" target="_blank" rel="noopener noreferrer">Multi-Class Fault Type Classification Using Sequence Components and Wavelet Features with Comparative Study of Machine Learning Models and Neural Networks ↗</a>
+    <div class="au">Santosh Kumar Chaudhary, Subash Khanal, Prabhat Kumar Chaudhary et al.</div>
+    <div class="meta">IEEE Xplore</div>
+  </div>
+  <div class="pub">
+    <div class="d">2024 · ICT CEEL, Khwopa Engineering College</div>
+    <a class="pt" href="https://doi.org/10.36227/techrxiv.170629334.48523426/v1" target="_blank" rel="noopener noreferrer">A Novel Approach in Sanitary Pad Vending Machine using Image Processing &amp; Internet of Things ↗</a>
+    <div class="au">Biplov Paneru, Prabhat Kumar Chaudhary</div>
+    <div class="meta">ICT-CEEL</div>
+  </div>
+  </main>
 
-            <script src="main.js"></script>
+<!-- PROJECTS -->
+<main class="page" id="p-projects">
+  <h2 class="t">Projects</h2><p class="lead">Hardware, software and companies.</p>
+  <div class="grid">
+    <div><div class="ph sq">FieldScan photo</div>
+      <div class="item" style="margin-top:12px"><h3>FieldScan</h3><p>A handheld, offline plant-disease scanner shaped like a torch. CNN inference on Raspberry Pi/ESP32 with a built-in display. Patent directions include multi-spectral imaging and adaptive on-device inference.</p></div></div>
+    <div><div class="ph sq">SCADA rig photo</div>
+      <div class="item" style="margin-top:12px"><h3>IoT SCADA</h3><p>Industrial monitoring and fault diagnostics on ESP32, presented at RUDK.</p></div></div>
+    <div><div class="ph sq">Readime screenshot</div>
+      <div class="item" style="margin-top:12px"><h3>Readime</h3><p>A research company building tools for researchers: Readime Cite, Readime Survey, and a pre-submission checker with a venue finder.</p></div></div>
+    <div><div class="ph sq">Savset screenshot</div>
+      <div class="item" style="margin-top:12px"><h3>Savset</h3><p>A marketing agency and video system studio cutting long and short-form content for brands. <a href="https://savset.com">savset.com</a></p></div></div>
+  </div>
+</main>
 
-            </div>
-      </body>
+<!-- MEDIA -->
+<main class="page" id="p-media">
+  <h2 class="t">Media</h2><p class="lead">Telling stories about tech and Nepal.</p>
+  <div class="item">
+    <h3>When AI Goes Wrong</h3>
+    <p class="meta"><a href="https://youtube.com/@prabhatkch">youtube.com/@prabhatkch</a></p>
+    <p>A talking-head series about real, sourced AI failures: Tay, Zillow, the Hong Kong deepfake call, Air Canada’s chatbot, Clearview AI, IBM Watson for Oncology and more.</p>
+    <div class="ph wide">Video thumbnail or channel photo</div>
+  </div>
+  <div class="item">
+    <h3>TheHamro</h3>
+    <p class="meta"><a href="https://thehamro.com">thehamro.com</a> · YouTube since September 2023</p>
+    <p>A news channel and website for Nepali audiences covering technology, education, awareness and rights, science, and business, with every post fact-checked before it goes live.</p>
+    <div class="ph wide">TheHamro screenshot</div>
+  </div>
+</main>
+
+<!-- LEADERSHIP -->
+<main class="page" id="p-leadership">
+  <h2 class="t">Leadership</h2><p class="lead">A timeline from the earliest milestone at the bottom to the most recent at the top.</p>
+  <div class="tl">
+    <div class="ti" style="--d:.9s"><div class="d">SEP 2026</div><h3>Presented at ICACT 2026</h3><p>IoT-based SCADA paper presented in Kathmandu, now on IEEE Xplore.</p></div>
+    <div class="ti" style="--d:.85s"><div class="d">AUG 2026</div><h3>Best Paper Award, IEEE ICTP 2026</h3><p>For the pigeon pea disease classification mobile app, at the inaugural ICT and Photonics conference in Kathmandu.</p></div>
+    <div class="ti" style="--d:.8s"><div class="d">C. 2026</div><h3>R&amp;D Engineer, Kaicho Group</h3><p>Embedded systems, SCADA and IoT.</p></div>
+    <div class="ti" style="--d:.7s"><div class="d">C. 2025 – NOW</div><h3>Vice Chair, IEEE Nepal</h3><p>Helping lead the IEEE community in Nepal.</p></div>
+    <div class="ti" style="--d:.5s"><div class="d">C. 2024 – NOW</div><h3>President, CRAST</h3><p>Leading the organisation and its members.</p></div>
+    <div class="ti" style="--d:.4s"><div class="d">C. 2024</div><h3>Founded Savset</h3><p>A marketing agency and video studio, later part of Birta Group with Readime and TheHamro.</p></div>
+    <div class="ti" style="--d:.3s"><div class="d">SEP 2023</div><h3>Launched TheHamro</h3><p>A YouTube news channel for Nepali audiences.</p></div>
+    <div class="ti" style="--d:.2s"><div class="d">C. 2021</div><h3>Began B.E. in Electronics &amp; Communication</h3><p>Nepal Engineering College, Pokhara University.</p></div>
+  </div>
+  <p class="meta" style="margin-top:26px">C. = approximate year.</p>
+  <div class="ph wide">Photo: speaking, IEEE event, team</div>
+</main>
+
+<!-- THOUGHTS -->
+<main class="page" id="p-thoughts">
+  <h2 class="t">Thoughts</h2><p class="lead">Notes on engineering, research and building in Nepal.</p>
+  <div id="posts"></div>
+</main>
+
+<!-- CONTACT -->
+<main class="page" id="p-contact">
+  <h2 class="t">Contact</h2><p class="lead">Collaborations, research, projects: write to me.</p>
+  <p><a href="mailto:theprabhatkch@gmail.com">theprabhatkch@gmail.com</a></p>
+  <p><a href="https://youtube.com/@prabhatkch">YouTube</a> · <a href="https://savset.com">Savset</a> · <a href="https://thehamro.com">TheHamro</a></p>
+  <div class="ph wide">Optional photo</div>
+</main>
+
+<footer>© 2026 Prabhat Kumar Chaudhary · Nepal</footer>
+</div>
+<script>
+(function(){
+  
+  var names=["home","about","research","projects","media","thoughts","leadership","contact"];
+  /* Add your posts here, newest first. One block per post. */
+  var POSTS=[
+    {date:"DEC 2026",title:"Your first post",body:["Write your thoughts here. Each post is one block like this one.","Add more paragraphs by adding more quoted strings."]}
+  ];
+  (function(){var c=document.getElementById("posts");if(!POSTS.length){c.innerHTML='<p class="meta">Nothing here yet.</p>';return}
+  POSTS.forEach(function(p){var a=document.createElement("article");a.className="post";var d=document.createElement("div");d.className="d";d.textContent=p.date;var h=document.createElement("h3");h.textContent=p.title;a.appendChild(d);a.appendChild(h);p.body.forEach(function(t){var q=document.createElement("p");q.textContent=t;a.appendChild(q)});c.appendChild(a)})})();
+  
+  function show(){
+    var h=(location.hash||"").replace("#","");
+    if(names.indexOf(h)<0)h="home";
+    names.forEach(function(n){
+      document.getElementById("p-"+n).classList.toggle("on",n===h);
+    });
+    document.querySelectorAll("#nav a").forEach(function(a){
+      a.classList.toggle("on",a.getAttribute("data-p")===h);
+    });
+    window.scrollTo(0,0);
+  }
+  var bg=document.getElementById("burger"),lk=document.getElementById("links");
+  function closeMenu(){lk.classList.remove("open");bg.setAttribute("aria-expanded","false");bg.innerHTML="&#9776;"}
+  bg.addEventListener("click",function(){var o=lk.classList.toggle("open");bg.setAttribute("aria-expanded",o);bg.innerHTML=o?"&#10005;":"&#9776;"});
+  lk.addEventListener("click",closeMenu);
+  document.querySelectorAll(".ti").forEach(function(t){t.setAttribute("tabindex","0")});
+  window.addEventListener("resize",function(){if(innerWidth>1000)closeMenu()});
+  window.addEventListener("hashchange",function(){closeMenu();show()});
+  show();
+})();
+</script>
+</body>
 </html>
